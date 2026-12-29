@@ -1,45 +1,46 @@
-### 👋 Hello, I'm Sadhana Dash! 🛡️
+👋 Hello, I'm Sadhana Dash! 🛡️
 
-### ⚡ B.Tech Computer Science & Engineering (Graduating 2026) | Aspiring SOC Analyst & Security Engineer
 
-I bridge the gap between core systems development and defensive cybersecurity operations. I leverage my software engineering foundation to build virtual security infrastructure, analyze network telemetry, and engineer high-fidelity threat detection rules inside modern SIEM environments. 
+⚡ SOC Analyst (L1) | EC-Council Certified SOC Analyst (CSA v2) | B.Tech CSE '26
 
-### 🌐 Connect & Verify My Work
+I am an EC-Council Certified SOC Analyst (CSA v2) and B.Tech Computer Science & Engineering graduate (CGPA: 8.85) with 6 months of hands-on experience as a Junior Security Analyst at Utkal Technologies. I bridge the gap between software engineering and defensive cybersecurity operations—building virtual SOC labs, analyzing network telemetry, and engineering high-fidelity detection rules inside modern SIEM platforms.
 
-* 💼 **LinkedIn Profile:** [Insert Your LinkedIn URL Here]
-* 📬 **Professional Email:** sadhanadash2005@gmail.com
-* 💻 **My Security Workstation:** github.com/sadhanazy
+🌐 Connect & Verify My Work
 
-### 🛠️ Technical Toolkit & Security Stack
+• 💼 LinkedIn: linkedin.com/in/sadhana-dash
+• 🌐 Cybersecurity Portfolio: sadhanazy.github.io/PORTFOLIO
+• 📬 Email: sadhanadash2005@gmail.com
+• 🏅 Certification: EC-Council Certified SOC Analyst (CSA v2) — Credential ID: ECCI920456783
 
-* **SIEM & Infrastructure Monitoring:** Wazuh Enterprise Manager, Splunk core log ingestion.
-* **Network & Traffic Analysis:** Wireshark deep packet inspection, TCP/IP profiling, protocols analysis (DNS, HTTP, SSH).
-* **System Log Auditing:** Windows Event ID mapping (Sysmon), Linux Authentication logging (/var/log/auth.log).
-* **Programming for Automation:** Python script engineering, Bash scripts, Next.js / TypeScript interfaces.
-* **Security Standards:** MITRE ATT&CK attack mapping, Incident Response Triage Frameworks.
+🛠️ Technical Toolkit & Security Stack
 
-### 🚀 Featured Cybersecurity Core Labs
+• SIEM & XDR Platforms: Wazuh (SIEM/XDR), Splunk Enterprise, IBM QRadar, Microsoft Sentinel, ELK Stack
+• SOC & Web Security: Alert Triage, Log Analysis, Incident Response, Threat Detection, Phishing Analysis, OWASP Top 10, Vulnerability Assessment
+• Network & Packet Analysis: Wireshark Deep Packet Inspection, Snort IDS, TCP/IP, DNS, HTTP, DHCP, SSH
+• Threat Intelligence & Frameworks: MITRE ATT&CK Mapping, VirusTotal, AbuseIPDB, Hybrid Analysis, Any.run, OSINT
+• Ticketing & Scripting: Jira, Trello, TheHive, Python, SQL, Bash, Linux (Kali, Ubuntu), Windows Event Logs (Sysmon)
 
-### 🛡️ [1. SSH Brute-Force Simulation & Wazuh SIEM Detection Engineering Lab](https://github.com/sadhanazy/SSH-BruteForce-SOC-Lab)
+🚀 Featured Cybersecurity & SOC Labs
 
-* **The Project:** Orchestrated a secure host-only virtual network containing an attacker machine, a protected target node, and a central Wazuh manager.
-* **The Action:** Executed high-velocity dictionary password attacks using the Hydra engine to stress-test authentication boundaries.
-* **The Analytics:** Analyzed system telemetry pipelines to correlate and validate high-severity alerts, reducing time-to-detection (TTD).
 
-### 🔍 [2. Web Attack & Network Forensics Packet Analysis Hub](https://github.com/sadhanazy/Web-Attack-Network-Forensics)
+🛡️ 1. SSH Brute-Force Simulation & Wazuh SIEM Detection Engineering Lab
 
-* **The Project:** Audited complex raw network stream environments to discover hostile signatures hidden within standard system traffic trends.
-* **The Action:** Leveraged Wireshark to dissect packet capture (PCAP) timelines containing active application exploits.
-* **The Analytics:** Traced malicious IP endpoints and mapped hostile injection footprints to verify indicators of compromise (IOCs).
+• Environment: Built an end-to-end virtual SOC lab with Wazuh SIEM ingesting logs from 5 Linux endpoints, simulating automated SSH brute-force campaigns using Hydra.
+• Detection Engineering: Authored 3 custom XML detection rules and tuned alert thresholds to flag brute-force behavior after 5 failed authentications within 30 seconds, reducing false-positive noise.
+• Artifacts: Includes Wazuh SIEM alert evidence (wazuh_siem_alerts.png) and filtered packet captures (ssh_bruteforce_filtered.pcapng).
 
-### ⚙️ [3. Threat Intelligence Pipeline & SOAR Automation Scripting](https://github.com/sadhanazy/ThreatIntel-SOAR-Automation)
+🔍 2. Web Attack & Network Forensics Packet Analysis Hub
 
-* **The Project:** Engineered custom scripts to minimize manual investigation times for incoming security operational alerts.
-* **The Action:** Created a modular lookup mechanism using Python to autonomously pull intelligence data.
-* **The Analytics:** Integrated API endpoints to programmatically evaluate suspicious IP addresses against live threat feeds.
+• Forensic Investigation: Captured and analyzed automated directory traversal reconnaissance (DIRB) against an Apache web server using Wireshark.
+• IoC Extraction: Identified over 1,000 anomalous HTTP GET requests within a 30-second window, mapped HTTP 404/200 response spikes, and traced exposed sensitive directories (/phpMyAdmin/, /cgi-bin/).
+• Artifacts: Includes archived raw network capture (web_scan_forensics.pcapng) for packet-level verification.
 
-### 🎯 Current Objectives
+⚙️ 3. Threat Intelligence Pipeline & SOAR Automation Scripting
 
-* Studying for **CompTIA Security+** / **Blue Team Level 1 (BTL1)** certifications.
-* Continuously engineering new detection labs to counter evolving threat actor mechanics.
-* Open to global opportunities in 24/7 Security Operations Centers (SOC) and Incident Response teams.
+• Automation Engine: Engineered a Python 3 automation script (intel_parser.py) to eliminate manual IoC lookup bottlenecks during L1 alert triage.
+• API Integration: Integrated the AbuseIPDB v2 REST API to parse JSON responses for abuse confidence scores, ISP/country context, and historical block counts, exporting enriched reports to CSV (threat_intel_report.csv).
+
+🎯 Current Focus & Availability
+
+• Continuous Upskilling: Pursuing Qualys VMDR specialist training alongside 30+ completed TryHackMe SOC Level 1 & Blue Team rooms.
+• Open to Opportunities: Immediate joiner based in Hyderabad, India, open to L1 SOC Analyst / Junior Security Analyst roles (24x7 rotational shifts, remote, or relocation).
